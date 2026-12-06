@@ -1,5 +1,5 @@
 window.GALERIA = {
-  "actualizado": "2026-12-04T13:00:37.692Z",
+  "actualizado": "2026-12-06T13:00:13.758Z",
   "sitio": {
     "lema": "Tráfico relevante",
     "redes": []
